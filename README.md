@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Next.js AI Chat
 
-## Getting Started
+A minimal AI chat interface built with Next.js, React, Tailwind CSS, and React Markdown. Send prompts to an AI backend via Next.js Server Actions and get formatted Markdown responses in real time.
 
-First, run the development server:
+Features
 
-```bash
+Clean, minimal chat interface with a fixed input bar
+
+Full Markdown rendering for AI responses (code blocks, headings, lists, etc.) via react-markdown
+
+Powered by Next.js Server Actions (src/app/action/aiAction.ts)
+
+Instant input clearing after sending a prompt
+
+Tech Stack
+
+Framework: Next.js (App Router + Turbopack)
+
+Language: TypeScript
+
+Styling: Tailwind CSS
+
+Markdown: react-markdown
+
+Getting Started
+
+1. Clone the repository
+
+git clone https://github.com/your-username/your-repo-name.git
+cd your-repo-name
+
+
+2. Install dependencies
+
+npm install
+
+
+3. Set up environment variables
+
+Create a .env.local file in the root directory and add your AI API key:
+
+API_KEY=your_api_key_here
+
+
+4. Run the development server
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Open http://localhost:3000 in your browser to start chatting.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Build for Production
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+npm run build
+npm run start
